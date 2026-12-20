@@ -1,0 +1,32 @@
+/.venv
+/2022 results computation.ipynb
+/2022 results.csv
+/2022 results.xlsx
+/Blank_contests.csv
+/OTH preferences.csv
+/OTH vote split.csv
+/OTH vote split.xlsx
+/Party classification.csv
+/Party classification.xlsx
+/Preference model-Joshua’s MacBook Pro.ipynb
+/Preference model.ipynb
+/Preference parties.csv
+/Preference parties.xlsx
+/Preference training.csv
+/Preftest.csv
+/Seats.csv
+/Seats.xlsx
+/actualprimary.csv
+/montecarlotest copy.csv
+/montecarlotest.csv
+/multi_column.csv
+/output.csv
+/output1.csv
+/preferences.csv
+/previous_results.csv
+/previousresulttest-DESKTOP-99HJCP0.csv
+/previousresulttest.csv
+/primary_votes_poll.csv
+/primary_votes_previous.csv
+/projected_outcomes.csv
+/swingtest.csv
